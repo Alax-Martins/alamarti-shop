@@ -4,21 +4,6 @@ Aplicação de e-commerce desenvolvida com React e TypeScript, com foco em consu
 
 O projeto foi desenvolvido como parte da minha jornada de estudos em Front-end, aplicando conceitos e práticas utilizadas no desenvolvimento moderno de aplicações React.
 
----
-
-## 🚀 Demonstração
-
-🔗 **Live Demo:** em breve
-
-🔗 **GitHub:** em breve
-
----
-
-## 📸 Preview
-
-> Adicionar posteriormente uma captura de tela da aplicação ou GIF demonstrando a navegação.
-
----
 
 # 📋 Sobre o projeto
 
