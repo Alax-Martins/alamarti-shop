@@ -35,7 +35,7 @@ export default function ProductDetails() {
                     onClick={() => navigate("/")}
                     className="rounded bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 transition-colors"
                 >
-                    Voltar para a Home
+                    Voltar
                 </button>
             </div>
         );
